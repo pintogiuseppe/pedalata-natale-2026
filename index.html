@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="it" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedalata di Natale 2026 – Colli Aniene</title>
+    <meta name="description" content="Pedalata di Natale 2026 a Colli Aniene: Domenica 20 Dicembre alle ore 10:00 (ritrovo e controllo bici ore 9:30 Parco Tozzetti). Insieme pedaliamo per la pace! Diploma di aiutante di Babbo Natale a fine pedalata.">
+
+    <!-- Open Graph / Anteprima WhatsApp e Social -->
+    <meta property="og:title" content="Pedalata di Natale 2026 🎄🚲 — Insieme pedaliamo per la pace!">
+    <meta property="og:description" content="Domenica 20 Dicembre ore 10:00 (ritrovo e controllo bici ore 9:30 Parco Tozzetti) • Arrivo Parco Tiburtino III. Diventa aiutante di Babbo Natale e ricevi il Diploma!">
+    <meta property="og:image" content="https://pedalatadinatale2026.biketoschool-collianiene.it/assets/immagine-hero.jpg">
+    <meta property="og:url" content="https://pedalatadinatale2026.biketoschool-collianiene.it/">
+    <meta property="og:type" content="website">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        natale: {
+                            red: '#C81E2B',
+                            darkred: '#9B111E',
+                            green: '#1E5128',
+                            lightgreen: '#2A9D8F',
+                            gold: '#D4A24C',
+                            cream: '#F7E8C8',
+                            snow: '#FAF8F4',
+                            dark: '#1C241E'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        festive: ['"Great Vibes"', 'cursive', 'sans-serif'],
+                        marker: ['"Permanent Marker"', 'cursive', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts: Great Vibes + Permanent Marker + Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700;800&family=Permanent+Marker&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero-bg-illustration {
+            opacity: 0.34;
+            filter: contrast(1.03) saturate(0.95);
+        }
+        @media (min-width: 1024px) {
+            .hero-bg-illustration {
+                opacity: 0.38;
+            }
+        }
+        .hero-light-fade {
+            background: linear-gradient(
+                180deg,
+                rgba(250, 248, 244, 0.88) 0%,
+                rgba(250, 248, 244, 0.78) 45%,
+                rgba(250, 248, 244, 0.90) 100%
+            );
+        }
+        @media (min-width: 1024px) {
+            .hero-light-fade {
+                background: linear-gradient(
+                    90deg,
+                    rgba(250, 248, 244, 0.92) 0%,
+                    rgba(250, 248, 244, 0.84) 48%,
+                    rgba(250, 248, 244, 0.56) 78%,
+                    rgba(250, 248, 244, 0.42) 100%
+                );
+            }
+        }
+        .diploma-bg-fade {
+            background: linear-gradient(
+                90deg,
+                rgba(247, 232, 200, 0.88) 0%,
+                rgba(247, 232, 200, 0.78) 65%,
+                rgba(247, 232, 200, 0.65) 100%
+            );
+        }
+        .cta-shadow {
+            box-shadow: 0 10px 25px -5px rgba(200, 30, 43, 0.35);
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.75; }
+            70% { transform: scale(1.35); opacity: 0; }
+            100% { transform: scale(1.35); opacity: 0; }
+        }
+        .play-pulse::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 9999px;
+            background-color: #C81E2B;
+            animation: pulse-ring 2s infinite;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body class="text-natale-dark antialiased bg-natale-snow selection:bg-natale-red selection:text-white">
+
+    <!-- 1. TOP BANNER INFORMATIVO -->
+    <div class="bg-natale-red text-white py-2 px-4 text-center text-xs sm:text-sm font-semibold sticky top-0 z-50 shadow-sm">
+        <div class="max-w-6xl mx-auto flex items-center justify-center gap-2 flex-wrap">
+            <span>Dom 20 Dicembre • Partenza ore 10:00 (Ritrovo e controllo bici ore 9:30)</span>
+            <span class="hidden sm:inline">•</span>
+            <span class="hidden sm:inline">Partecipazione libera e gratuita 🚴‍♂️✨</span>
+        </div>
+    </div>
+
+    <!-- 2. STRISCIA BIANCA HEADER CON LOGO BIKE TO SCHOOL -->
+    <header class="bg-white/95 backdrop-blur-md border-b border-stone-200/80 z-40 relative">
+        <div class="max-w-6xl mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
+            <!-- Logo Bike to School + Titolo Natalizio -->
+            <a href="#" class="flex items-center gap-3 group min-w-0">
+                <img src="/assets/Bts-Colli-Aniene.jpg" alt="Logo Bike to School Colli Aniene" class="h-11 sm:h-12 w-auto object-contain rounded-xl border border-stone-200 bg-white p-0.5 flex-shrink-0">
+                <span class="font-festive text-3xl sm:text-4xl text-natale-red leading-none tracking-normal truncate pt-1">
+                    Pedalata di Natale
+                </span>
+            </a>
+
+            <!-- Azioni rapide header -->
+            <div class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
+                <a href="#percorso" class="hidden md:inline-flex items-center text-sm font-semibold text-stone-600 hover:text-natale-green px-3 py-2 transition-colors">
+                    Il Percorso
+                </a>
+                <button onclick="downloadICS()" class="inline-flex items-center gap-1.5 bg-natale-green hover:bg-natale-dark text-white font-semibold text-xs sm:text-sm px-3.5 sm:px-4 py-2.5 rounded-full transition-all duration-200 shadow-sm cursor-pointer">
+                    <i class="fa-regular fa-calendar-plus text-natale-cream"></i>
+                    <span>Salva Data</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. HERO SECTION CHIARA CON ILLUSTRAZIONE IN TRASPARENZA -->
+    <section class="relative overflow-hidden py-8 sm:py-12 lg:py-16 px-4 bg-natale-snow border-b border-stone-200/70">
+        <!-- Illustrazione della locandina in trasparenza -->
+        <div class="absolute inset-0 z-0 pointer-events-none">
+            <img src="/assets/immagine-hero.jpg" alt="Illustrazione natalizia del bambino in bicicletta a Colli Aniene" onerror="this.onerror=null;this.src='locandina.jpeg';" class="w-full h-full object-cover object-center hero-bg-illustration">
+            <div class="absolute inset-0 hero-light-fade"></div>
+        </div>
+
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center relative z-10">
+            
+            <!-- Colonna Testi & Info (Mobile-first) -->
+            <div class="lg:col-span-7 text-center lg:text-left space-y-5">
+                
+                <!-- Titolo con font Great Vibes + Strillo Pace in Permanent Marker -->
+                <div>
+                    <h1 class="font-festive text-6xl sm:text-7xl lg:text-[4.75rem] text-natale-red leading-[1.05] tracking-normal">
+                        Pedalata di Natale 2026
+                    </h1>
+                    <p class="font-marker text-2xl sm:text-3xl lg:text-[2.15rem] text-natale-green tracking-wide mt-2 leading-snug">
+                        Insieme pedaliamo per la pace!
+                    </p>
+                </div>
+
+                <!-- Sottotitolo snello -->
+                <p class="text-base sm:text-lg text-stone-700 font-normal max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                    Torna la sfilata natalizia su due ruote nel cuore di <strong class="text-natale-dark">Colli Aniene</strong>! Unisciti alle famiglie con bici, monopattini e passeggini addobbati a festa.
+                </p>
+
+                <!-- UNICO BLOCCO INFO PULITO (Niente box dentro i box) -->
+                <div class="bg-white/95 backdrop-blur-md border border-stone-200/90 rounded-3xl px-5 py-4 sm:px-6 sm:py-5 max-w-2xl mx-auto lg:mx-0 shadow-md text-left">
+                    <div class="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-stone-200">
+                        
+                        <div class="pb-3.5 sm:pb-0 sm:pr-4">
+                            <span class="block text-[11px] uppercase tracking-wider text-natale-red font-extrabold">
+                                <i class="fa-regular fa-calendar mr-1"></i> Quando
+                            </span>
+                            <span class="block text-base sm:text-lg font-extrabold text-natale-dark mt-0.5 leading-snug">
+                                Domenica 20 Dicembre
+                            </span>
+                            <span class="block text-sm font-bold text-natale-red mt-0.5">
+                                Partenza ore 10:00
+                            </span>
+                        </div>
+
+                        <div class="py-3.5 sm:py-0 sm:px-4">
+                            <span class="block text-[11px] uppercase tracking-wider text-natale-green font-extrabold">
+                                <i class="fa-solid fa-bicycle mr-1"></i> Partenza
+                            </span>
+                            <span class="block text-base sm:text-lg font-extrabold text-natale-dark mt-0.5 leading-snug">
+                                Parco Tozzetti
+                            </span>
+                            <span class="block text-xs sm:text-sm font-semibold text-stone-600 mt-0.5 leading-snug">
+                                Ritrovo e controllo bici ore 9:30
+                            </span>
+                        </div>
+
+                        <div class="pt-3.5 sm:pt-0 sm:pl-4">
+                            <span class="block text-[11px] uppercase tracking-wider text-natale-red font-extrabold">
+                                <i class="fa-solid fa-location-dot mr-1"></i> Arrivo
+                            </span>
+                            <span class="block text-base sm:text-lg font-extrabold text-natale-dark mt-0.5 leading-snug">
+                                Parco Tiburtino III
+                            </span>
+                            <span class="block text-xs sm:text-sm font-semibold text-stone-600 mt-0.5">
+                                Festa finale insieme
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- BOX DIPLOMA SEPARATO CON IMMAGINE IN TRASPARENZA -->
+                <div class="relative overflow-hidden bg-natale-cream border border-natale-gold rounded-2xl px-4 py-4 sm:px-5 sm:py-4 max-w-2xl mx-auto lg:mx-0 shadow-sm text-left text-[#5C3D12]">
+                    <img src="Gemini_Generated_Image_2pczoz2pczoz2pcz_2.jpg" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover object-center opacity-25 pointer-events-none z-0">
+                    <div class="absolute inset-0 diploma-bg-fade pointer-events-none z-0"></div>
+                    <div class="relative z-10 flex items-center gap-3.5">
+                        <div class="w-11 h-11 rounded-xl bg-white/85 border border-natale-gold/60 text-[#5C3D12] flex items-center justify-center text-lg flex-shrink-0 shadow-xs">
+                            <i class="fa-solid fa-scroll"></i>
+                        </div>
+                        <div class="leading-snug">
+                            <p class="font-festive text-3xl sm:text-4xl text-natale-red leading-none">							
+                                Vuoi diventare l'aiutante di Babbo Natale?
+                            </p>
+                            <p class="text-sm sm:text-base leading-snug font-semibold text-[#5C3D12] mt-1">
+								A fine pedalata tutti i bambini riceveranno il <strong class="font-extrabold">Diploma ufficiale</strong>!
+							</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CTA, Condivisione & Aggiungi al Calendario -->
+                <div class="pt-1 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center lg:justify-start gap-2.5 sm:gap-3">
+                    <a href="#percorso" class="bg-natale-red hover:bg-natale-darkred text-white text-sm sm:text-base font-bold px-6 py-3.5 rounded-2xl transition-all duration-200 cta-shadow text-center flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <span>Scopri il Percorso</span>
+                    </a>
+                    <button onclick="shareEvent()" class="bg-white hover:bg-stone-50 text-natale-dark text-sm sm:text-base font-semibold px-5 py-3.5 rounded-2xl border border-stone-300 transition-all text-center flex items-center justify-center gap-2 cursor-pointer shadow-sm">
+                        <i class="fa-brands fa-whatsapp text-lg text-green-600"></i>
+                        <span>Invita gli amici</span>
+                    </button>
+                    <button onclick="downloadICS()" class="bg-natale-green hover:bg-natale-dark text-white text-sm sm:text-base font-semibold px-5 py-3.5 rounded-2xl transition-all text-center flex items-center justify-center gap-2 cursor-pointer shadow-sm">
+                        <i class="fa-regular fa-calendar-check text-natale-cream"></i>
+                        <span>Aggiungi al calendario</span>
+                    </button>
+                </div>
+
+                <!-- Micro-note essenziali -->
+                <div class="flex flex-wrap items-center justify-center lg:justify-start gap-x-5 gap-y-1.5 text-xs sm:text-sm font-medium text-stone-600">
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-natale-green"></i> Nessuna iscrizione</span>
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-natale-green"></i> Partecipazione gratuita</span>
+                    <span class="flex items-center gap-1.5"><i class="fa-solid fa-circle-check text-natale-green"></i> Adatta a tutte le età</span>
+                </div>
+            </div>
+
+            <!-- Colonna Player Video Teaser 9:16 -->
+            <div class="lg:col-span-5">
+                <div class="bg-natale-dark rounded-[2.2rem] p-3 border border-stone-300 shadow-2xl relative max-w-[340px] sm:max-w-[360px] mx-auto">
+                    <div class="flex items-center justify-between px-3 py-2 border-b border-white/10 mb-2">
+                        <div class="flex items-center gap-1.5">
+                            <span class="w-2.5 h-2.5 rounded-full bg-red-500 inline-block"></span>
+                            <span class="w-2.5 h-2.5 rounded-full bg-yellow-500 inline-block"></span>
+                            <span class="w-2.5 h-2.5 rounded-full bg-green-500 inline-block"></span>
+                        </div>
+                        <span class="text-xs text-gray-300 font-medium">
+                            <i class="fa-solid fa-film text-natale-gold mr-1"></i> Video Teaser 2026
+                        </span>
+                    </div>
+
+                    <div class="relative rounded-2xl overflow-hidden aspect-[9/16] bg-black group">
+                        <div id="videoCover" onclick="playTeaserVideo()" class="absolute inset-0 z-10 cursor-pointer flex flex-col items-center justify-center px-4 bg-black/30 transition-all duration-300 group-hover:bg-black/20">
+                            <img src="locandina.jpeg" alt="Locandina Pedalata di Natale 2026" class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-500 -z-10">
+                            
+                            <button type="button" aria-label="Riproduci video teaser" class="play-pulse relative mt-56 sm:mt-60 w-20 h-20 rounded-full bg-natale-red hover:bg-natale-darkred text-white flex items-center justify-center text-3xl shadow-2xl border-4 border-white/90 transition-transform duration-200 group-hover:scale-110 cursor-pointer">
+                                <i class="fa-solid fa-play ml-1.5"></i>
+                            </button>
+
+                            <span class="mt-4 bg-black/80 backdrop-blur-md text-white text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full border border-white/25 shadow-lg">
+                                Guarda il video (0:26)
+                            </span>
+                        </div>
+
+                        <video id="promoVideo" class="w-full h-full object-cover" controls playsinline preload="metadata" poster="locandina.jpeg">
+                            <source src="teaser.mp4" type="video/mp4">
+                            Il tuo browser non supporta la riproduzione dei video.
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 4. SEZIONE PUNTI DI FORZA -->
+    <section class="py-14 sm:py-16 px-4 bg-white border-b border-stone-200/70">
+        <div class="max-w-6xl mx-auto">
+            
+            <div class="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-natale-green mt-1">La gioia su due ruote</h2>
+                <p class="text-stone-600 mt-2.5 text-sm sm:text-base">La Pedalata di Natale è un'occasione speciale per vivere Colli Aniene in allegria e sicurezza.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                
+                <!-- Card 1 -->
+                <div class="bg-natale-snow p-7 sm:p-8 rounded-3xl border border-stone-200/70">
+                    <div class="w-12 h-12 bg-natale-green/10 text-natale-green rounded-2xl flex items-center justify-center text-xl font-bold mb-5">
+                        <i class="fa-solid fa-children"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-natale-dark mb-2">Adatta a Tutti</h3>
+                    <p class="text-stone-600 leading-relaxed text-sm">
+                        Ritmo a misura di bambino! Perfetto per bici, monopattini e passeggini. Nessuna fretta e nessuna competizione.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-natale-snow p-7 sm:p-8 rounded-3xl border border-stone-200/70">
+                    <div class="w-12 h-12 bg-natale-red/10 text-natale-red rounded-2xl flex items-center justify-center text-xl font-bold mb-5">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-natale-dark mb-2">Luci, Suoni & Colori</h3>
+                    <p class="text-stone-600 leading-relaxed text-sm">
+                        Addobba il manubrio con lucine, campanelli e indossa il cappello di Babbo Natale!
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-natale-snow p-7 sm:p-8 rounded-3xl border border-stone-200/70">
+                    <div class="w-12 h-12 bg-natale-green/10 text-natale-green rounded-2xl flex items-center justify-center text-xl font-bold mb-5">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-natale-dark mb-2">Mobilità Sostenibile</h3>
+                    <p class="text-stone-600 leading-relaxed text-sm">
+                        Un modo allegro per vivere il quartiere in sicurezza e senza auto, passando vicino alle nostre scuole.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SEZIONE PERCORSO & TIMELINE -->
+    <section id="percorso" class="py-14 sm:py-16 px-4 bg-natale-snow">
+        <div class="max-w-5xl mx-auto">
+            
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-natale-green font-bold text-xs sm:text-sm uppercase tracking-wider">La Mappa dell'Evento</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-natale-dark mt-1">Il Percorso della Sfilata</h2>
+                <p class="text-stone-600 mt-2 text-sm">Domenica 20 Dicembre: ritrovo e controllo bici alle ore 9:30 a Parco Tozzetti, partenza alle ore 10:00.</p>
+            </div>
+
+            <!-- Timeline Container -->
+            <div class="relative border-l-4 border-natale-green/30 ml-4 sm:ml-32 space-y-8 sm:space-y-10">
+                
+                <!-- Tappa 1 -->
+                <div class="relative pl-7 sm:pl-10">
+                    <div class="absolute -left-[18px] top-1.5 w-8 h-8 rounded-full bg-natale-green text-white flex items-center justify-center text-sm font-bold border-4 border-natale-snow shadow">
+                        1
+                    </div>
+                    <div class="hidden sm:block absolute -left-32 top-2 w-24 text-right text-xs font-bold text-natale-green">
+                        ORE 9:30 / 10:00
+                    </div>
+                    <div class="bg-white p-5 sm:p-6 rounded-2xl shadow-sm border border-stone-200/70">
+                        <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
+                            <h3 class="text-lg font-bold text-natale-dark">Parco Tozzetti</h3>
+                            <span class="text-xs bg-natale-green/10 text-natale-green font-semibold px-2.5 py-1 rounded-md">Ritrovo e controllo bici ore 9:30 • Partenza ore 10:00</span>
+                        </div>
+                        <p class="text-sm text-stone-600">
+                            Ritrovo e controllo bici alle ore 9:30, ultimi ritocchi ai cappellini di Babbo Natale e agli addobbi luminosi sulle biciclette, poi partenza alle ore 10:00 tutti insieme!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tappa 2 -->
+                <div class="relative pl-7 sm:pl-10">
+                    <div class="absolute -left-[18px] top-1.5 w-8 h-8 rounded-full bg-natale-gold text-natale-dark flex items-center justify-center text-sm font-bold border-4 border-natale-snow shadow">
+                        2
+                    </div>
+                    <div class="hidden sm:block absolute -left-32 top-2 w-24 text-right text-xs font-bold text-[#8A611C]">
+                        SFILATA
+                    </div>
+                    <div class="bg-white p-5 sm:p-6 rounded-2xl shadow-sm border border-stone-200/70">
+                        <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
+                            <h3 class="text-lg font-bold text-natale-dark">Vie del Quartiere & Zona Scuole</h3>
+                            <span class="font-marker text-xs bg-natale-cream text-[#5C3D12] px-2.5 py-1 rounded-md">Insieme pedaliamo per la pace!</span>
+                        </div>
+                        <p class="text-sm text-stone-600">
+                            Attraversamento guidato e protetto davanti agli istituti scolastici di Colli Aniene e lungo le strade del quartiere a ritmo rilassato.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tappa 3 -->
+                <div class="relative pl-7 sm:pl-10">
+                    <div class="absolute -left-[18px] top-1.5 w-8 h-8 rounded-full bg-natale-red text-white flex items-center justify-center text-sm font-bold border-4 border-natale-snow shadow">
+                        3
+                    </div>
+                    <div class="hidden sm:block absolute -left-32 top-2 w-24 text-right text-xs font-bold text-natale-red">
+                        ARRIVO & DIPLOMA
+                    </div>
+                    <div class="bg-white p-5 sm:p-6 rounded-2xl shadow-sm border border-stone-200/70">
+                        <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
+                            <h3 class="text-lg font-bold text-natale-dark">Parco Tiburtino III</h3>
+                            <span class="text-xs bg-natale-red/10 text-natale-red font-semibold px-2.5 py-1 rounded-md">Arrivo, Festa & Diploma</span>
+                        </div>
+                        <p class="text-sm text-stone-600">
+                            Arrivo in grande stile! Foto di gruppo, saluti natalizi e consegna a fine pedalata del <strong>Diploma ufficiale di aiutante di Babbo Natale</strong> a tutti i bambini.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Box Promemoria Finale -->
+            <div class="mt-12 sm:mt-14 bg-natale-green text-white rounded-3xl p-7 sm:p-10 text-center shadow-lg">
+                <h3 class="font-festive text-4xl sm:text-5xl font-normal mb-2">Vuoi diventare l'aiutante di Babbo Natale?</h3>
+                <p class="text-white/90 text-sm sm:text-base max-w-2xl mx-auto mb-6">
+                    Ti aspettiamo <strong>Domenica 20 Dicembre</strong> con <strong>ritrovo e controllo bici alle ore 9:30 a Parco Tozzetti</strong> e <strong>partenza alle ore 10:00</strong>. A fine pedalata per tutti i bambini c'è il <strong>Diploma ufficiale</strong>!
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+                    <button onclick="downloadICS()" class="w-full sm:w-auto bg-natale-red hover:bg-natale-darkred text-white font-bold px-6 py-3.5 rounded-2xl transition shadow-md flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        <span>Aggiungi al Calendario</span>
+                    </button>
+                    <button onclick="shareEvent()" class="w-full sm:w-auto bg-white text-natale-dark hover:bg-stone-100 font-bold px-6 py-3.5 rounded-2xl transition shadow flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-brands fa-whatsapp text-green-600 text-lg"></i>
+                        <span>Condividi su WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-natale-dark text-white py-10 px-4 border-t border-white/10">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            
+            <div class="space-y-1.5">
+                <div class="flex items-center justify-center md:justify-start gap-2 text-3xl font-festive text-natale-cream">
+                    <span>Pedalata di Natale 2026</span>
+                </div>
+                <p class="text-xs text-gray-400">Bike to School Colli Aniene • Insieme pedaliamo per la pace!</p>
+            </div>
+
+            <div class="text-xs text-gray-400 space-y-1">
+                <p>Partecipazione libera e gratuita. Ogni genitore è responsabile dei propri minori durante il corteo.</p>
+                <p>© 2026 Bike to School Colli Aniene</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT -->
+    <script>
+        function playTeaserVideo() {
+            const cover = document.getElementById('videoCover');
+            const video = document.getElementById('promoVideo');
+            cover.classList.add('hidden');
+            video.play().catch(() => {});
+        }
+
+        function downloadICS() {
+            const icsContent = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Bike to School Colli Aniene//Pedalata di Natale 2026//IT',
+                'BEGIN:VEVENT',
+                'DTSTART:20261220T083000Z',
+                'DTEND:20261220T113000Z',
+                'SUMMARY:Pedalata di Natale 2026 - Insieme pedaliamo per la pace!',
+                'DESCRIPTION:Domenica 20 Dicembre: ritrovo e controllo bici ore 9:30 Parco Tozzetti, partenza ore 10:00 verso Parco Tiburtino III. Vuoi diventare aiutante di Babbo Natale? A fine pedalata riceverai il Diploma!',
+                'LOCATION:Parco Tozzetti, Colli Aniene, Roma',
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'pedalata-di-natale-2026.ics';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        function shareEvent() {
+            const text = "🎄🚲 Pedalata di Natale 2026 — Insieme pedaliamo per la pace!\nDomenica 20 Dicembre ore 10:00 (ritrovo e controllo bici ore 9:30 Parco Tozzetti) • Arrivo Parco Tiburtino III.\nVuoi diventare l'aiutante di Babbo Natale? A fine pedalata c'è il Diploma per i bambini! Scopri i dettagli:";
+            const url = window.location.href;
+            if (navigator.share) {
+                navigator.share({ title: 'Pedalata di Natale 2026', text: text, url: url }).catch(() => {});
+            } else {
+                window.open('https://wa.me/?text=' + encodeURIComponent(text + ' ' + url), '_blank');
+            }
+        }
+    </script>
+</body>
+</html>
