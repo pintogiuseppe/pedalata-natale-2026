@@ -278,10 +278,16 @@
                             </span>
                         </div>
 
-                        <video id="promoVideo" class="w-full h-full object-cover" controls playsinline preload="metadata" poster="locandina.jpeg">
-                            <source src="assets/teaser.mp4" type="video/mp4">
-                            Il tuo browser non supporta la riproduzione dei video.
-                        </video>
+						<iframe
+						    id="promoVideo"
+						    class="w-full h-full object-cover"
+						    data-src="https://www.youtube.com/embed/ZbLEBB3Tn98?rel=0"
+						    src="https://www.youtube.com/embed/ZbLEBB3Tn98?rel=0"
+						    referrerpolicy="strict-origin-when-cross-origin"
+						    title="Video Teaser Pedalata di Natale 2026"
+						    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+						    allowfullscreen>
+						</iframe>
                     </div>
                 </div>
             </div>
@@ -452,11 +458,13 @@
     <!-- INTERACTIVE JAVASCRIPT -->
     <script>
         function playTeaserVideo() {
-            const cover = document.getElementById('videoCover');
-            const video = document.getElementById('promoVideo');
-            cover.classList.add('hidden');
-            video.play().catch(() => {});
-        }
+			const cover = document.getElementById('videoCover');
+			const iframe = document.getElementById('promoVideo');
+			cover.classList.add('hidden');
+			if (iframe && iframe.dataset.src) {
+				iframe.src = iframe.dataset.src + '&autoplay=1';
+			}
+		}
 
         function downloadICS() {
             const icsContent = [
